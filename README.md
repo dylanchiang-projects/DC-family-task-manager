@@ -32,7 +32,7 @@ legacy/       舊版 PHP 項目（重構完成後移除）
 
 ```bash
 pnpm install            # 安裝所有 workspace 依賴
-pnpm dev:api            # 本地啟動後端 Worker（wrangler dev，默認 :8787）
+pnpm dev:api            # 本地啟動後端 Worker（cf dev，默認 :8787）
 pnpm dev:web:prod       # 本地啟動前端，直接連 production 後端
 
 # 健康檢查
